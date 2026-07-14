@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.2.0/css/all.min.css">
+</head>
+
+<body>
+    <form action="">
+        <h1>Student Registration Form</h1>
+        <label for="name">Name</label>
+        <input type="text" name="name" class="inp" placeholder="Enter Your Full Name">
+        
+        <label for="email">Email Address</label>
+        <input type="email" name="email" class="inp" placeholder="Enter Your Email">
+        
+        <label for="phn">Phone Number</label>
+        <input type="number" name="phn" class="inp" placeholder="Enter Your Phone Number">
+        <div>
+            <!-- div for course -->
+            <div id="drop">
+                <label for="course">Course Intrested In</label>
+                <select name="course" id="">
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="js">JavaScript</option>
+                    <option value="php">Php</option>
+                    <Option value="reactjs">React.Js</Option>
+                    </select>
+            </div>
+            <!-- div for gander -->
+            <div id="radio">
+
+                <label for="gender">Gender</label>
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Male</label>
+                <input type="radio" name="gender" value="female" id="female">
+                <label for="female">Female</label>
+                <input type="radio" value="other" name="gender" id="other">
+                <label for="other">Other</label>
+            </div>
+        </div>
+        <label for="msg">Message</label><br>
+        <textarea name="msg" id="msg" placeholder="Write Your Message here"></textarea><br>
+        <input type="checkbox" name="checkbox" id="">
+        <label for="checkbox">I agree to the terms and conditions</label>
+        <br>
+        <input type="submit">
+
+        
+
+    </form>
+</body>
+
+</html>
